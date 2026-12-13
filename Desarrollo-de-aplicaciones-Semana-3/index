@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sistema de Gestión de Turnos Médicos</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f7fb;
+            color: #333;
+        }
+
+        header {
+            background-color: #1769aa;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        nav {
+            background-color: #104d80;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        main {
+            width: 85%;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section, article, aside {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #1769aa;
+        }
+
+        img {
+            width: 100%;
+            max-width: 500px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        iframe {
+            width: 100%;
+            max-width: 560px;
+            height: 315px;
+            display: block;
+            margin: 20px auto;
+        }
+
+        footer {
+            background-color: #104d80;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        a {
+            color: #1769aa;
+        }
+
+        nav a {
+            color: white;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ENCABEZADO PRINCIPAL -->
+    <header>
+        <h1>Sistema de Gestión de Turnos Médicos</h1>
+        <p>Organizando la atención médica de manera fácil y eficiente.</p>
+    </header>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#quienes-somos">Quiénes Somos</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <main>
+
+        <!-- SECCIÓN INICIO -->
+        <section id="inicio">
+            <h2>Bienvenidos</h2>
+
+            <p>
+                El Sistema de Gestión de Turnos Médicos es un proyecto
+                diseñado para facilitar la organización de citas médicas
+                y mejorar la atención de los pacientes en una clínica.
+                Nuestro objetivo es optimizar el proceso de asignación
+                de turnos y ofrecer una experiencia más organizada.
+            </p>
+        </section>
+
+        <!-- SECCIÓN QUIÉNES SOMOS -->
+        <section id="quienes-somos">
+
+            <h2>Quiénes Somos</h2>
+
+            <p>
+                Somos un proyecto enfocado en desarrollar una solución
+                tecnológica para mejorar la administración de los
+                servicios médicos. El Sistema de Gestión de Turnos
+                Médicos busca facilitar la organización de las citas
+                y permitir que los pacientes puedan acceder a una
+                atención más ordenada. Esta propuesta surge de la
+                necesidad de optimizar los procesos administrativos
+                dentro de una clínica, evitando inconvenientes en la
+                asignación de horarios y mejorando la comunicación
+                entre los pacientes y el personal de salud.
+                Mediante esta plataforma se plantea organizar la
+                información de los turnos, gestionar las solicitudes
+                de citas y brindar una mejor planificación de las
+                consultas médicas. Además, el sistema pretende reducir
+                los tiempos de espera y contribuir al aprovechamiento
+                de los recursos disponibles. Este proyecto representa
+                una alternativa tecnológica que busca apoyar el trabajo
+                del personal administrativo y ofrecer a los pacientes
+                un servicio más eficiente, accesible y organizado.
+            </p>
+
+            <img
+                src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=900"
+                alt="Profesional de salud atendiendo en un entorno médico">
+
+        </section>
+
+        <!-- SECCIÓN DE SERVICIOS -->
+        <section id="servicios">
+
+            <h2>Nuestros Servicios</h2>
+
+            <p>El sistema contempla las siguientes funcionalidades:</p>
+
+            <ul>
+                <li>Registro de pacientes.</li>
+                <li>Agendamiento de citas médicas.</li>
+                <li>Consulta de horarios disponibles.</li>
+                <li>Organización de turnos por especialidad.</li>
+                <li>Administración de citas médicas.</li>
+                <li>Control y seguimiento de turnos.</li>
+            </ul>
+
+        </section>
+
+        <!-- SECCIÓN DE CONTACTO -->
+        <section id="contacto">
+
+            <h2>Contacto</h2>
+
+            <p>Para obtener más información sobre nuestro proyecto:</p>
+
+            <p>
+                <strong>Correo electrónico:</strong>
+                <a href="mailto:tu_correo@ejemplo.com">
+                    tu_correo@ejemplo.com
+                </a>
+            </p>
+
+            <p><strong>Teléfono:</strong> 09XXXXXXXX</p>
+
+            <p><strong>Dirección:</strong> Guayaquil, Ecuador.</p>
+
+            <p>
+                <strong>Redes sociales:</strong>
+                <a href="https://www.facebook.com/" target="_blank">Facebook</a> |
+                <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+            </p>
+
+        </section>
+
+        <!-- INFORMACIÓN COMPLEMENTARIA -->
+        <aside>
+
+            <h2>Información importante</h2>
+
+            <p>
+                Se recomienda solicitar los turnos médicos con
+                anticipación para facilitar la organización de
+                las consultas y evitar tiempos de espera.
+            </p>
+
+            <p><strong>Horario de atención:</strong></p>
+
+            <ul>
+                <li>Lunes a viernes: 08:00 a 17:00.</li>
+                <li>Sábados: 08:00 a 12:00.</li>
+            </ul>
+
+        </aside>
+
+        <!-- VIDEO INFORMATIVO -->
+        <article>
+
+            <h2>Importancia de la atención médica</h2>
+
+            <p>
+                La organización de las citas médicas contribuye
+                a mejorar la atención y planificación de los
+                servicios de salud.
+            </p>
+
+            <iframe
+                src="https://www.youtube.com/embed/VIDEO_ID"
+                title="Video informativo sobre atención médica"
+                allowfullscreen>
+            </iframe>
+
+        </article>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+
+        <p>Desarrollado por: Roxana Monserrate</p>
+
+        <p>Asignatura: Desarrollo de Aplicaciones</p>
+
+        <p>© 2026 - Todos los derechos reservados.</p>
+
+    </footer>
+
+</body>
+</html>
